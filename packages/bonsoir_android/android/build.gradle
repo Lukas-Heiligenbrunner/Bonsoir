@@ -1,9 +1,9 @@
-group 'fr.skyost.bonsoir'
-version = "1.0.0"
-
 plugins {
     id 'com.android.library'
 }
+
+group 'fr.skyost.bonsoir'
+version = "1.0.0"
 
 android {
     if (project.android.hasProperty("namespace")) {
